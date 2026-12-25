@@ -3,7 +3,7 @@
   "slug": "handy",
   "repoUrl": "https://github.com/cjpais/Handy",
   "source": "api",
-  "lastSuccessAt": "2026-12-18T14:31:24.218Z",
+  "lastSuccessAt": "2026-12-25T10:01:03.531Z",
   "partialFailures": [
     {
       "at": "2026-09-28T17:10:20.964Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "cjpais/Handy",
-      "stargazers_count": 43065,
-      "forks_count": 4140,
-      "open_issues_count": 200,
+      "stargazers_count": 43818,
+      "forks_count": 4266,
+      "open_issues_count": 213,
       "language": "Rust",
-      "pushed_at": "2026-12-09T21:32:26Z",
-      "updated_at": "2026-12-18T14:24:18Z",
+      "pushed_at": "2026-12-22T05:47:39Z",
+      "updated_at": "2026-12-25T09:55:38Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -64,7 +64,7 @@
     "latestReleaseAt": "2026-12-07T15:52:37Z",
     "homepage": "https://handy.computer",
     "sync": {
-      "syncedAt": "2026-12-18T14:31:24.218Z",
+      "syncedAt": "2026-12-25T10:01:03.531Z",
       "source": "api"
     }
   },

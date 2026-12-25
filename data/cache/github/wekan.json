@@ -3,7 +3,7 @@
   "slug": "wekan",
   "repoUrl": "https://github.com/wekan/wekan",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:31:38.403Z",
+  "lastSuccessAt": "2026-12-25T09:57:15.380Z",
   "partialFailures": [
     {
       "at": "2026-09-29T13:23:02.563Z",
@@ -35,12 +35,12 @@
   "github": {
     "repository": {
       "full_name": "wekan/wekan",
-      "stargazers_count": 21182,
-      "forks_count": 3002,
+      "stargazers_count": 21201,
+      "forks_count": 3005,
       "open_issues_count": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-01T13:06:42Z",
-      "updated_at": "2026-11-30T22:18:45Z",
+      "pushed_at": "2026-12-25T06:48:37Z",
+      "updated_at": "2026-12-25T03:50:22Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -58,12 +58,18 @@
         "sandstorm",
         "snapcraft",
         "wekan"
-      ]
+      ],
+      "created_at": "2014-01-21T01:26:28Z",
+      "owner": {
+        "login": "wekan",
+        "type": "Organization",
+        "html_url": "https://github.com/wekan"
+      }
     },
-    "latestReleaseAt": "2026-11-29T22:38:39Z",
+    "latestReleaseAt": "2026-12-25T00:58:50Z",
     "homepage": "https://wekan.fi",
     "sync": {
-      "syncedAt": "2026-12-01T18:31:38.403Z",
+      "syncedAt": "2026-12-25T09:57:15.380Z",
       "source": "api"
     },
     "html": {
@@ -95,20 +101,37 @@
         "label": "GitHub Releases",
         "url": "https://github.com/wekan/wekan/releases/latest",
         "facts": {
-          "tag": "v13.37",
+          "tag": "v13.90",
           "assets": [
-            "WeKan-13.37-aarch64-musl.AppImage",
-            "WeKan-13.37-aarch64.AppImage",
-            "WeKan-13.37-armhf.AppImage",
-            "WeKan-13.37-i686.AppImage",
-            "WeKan-13.37-x86_64-musl.AppImage",
-            "WeKan-13.37-x86_64.AppImage"
+            "WeKan-13.90-aarch64-musl.AppImage",
+            "WeKan-13.90-aarch64.AppImage",
+            "WeKan-13.90-aarch64.flatpak",
+            "WeKan-13.90-armhf.AppImage",
+            "WeKan-13.90-i686.AppImage",
+            "WeKan-13.90-x86_64-musl.AppImage"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/wekan/wekan/releases/tag/v13.37",
-          "fetchedAt": "2026-11-30T03:28:33.487Z"
+          "url": "https://github.com/wekan/wekan/releases/tag/v13.90",
+          "fetchedAt": "2026-12-25T09:57:12.233Z"
+        }
+      },
+      {
+        "type": "github-releases",
+        "platform": "macos",
+        "label": "GitHub Releases",
+        "url": "https://github.com/wekan/wekan/releases/latest",
+        "facts": {
+          "tag": "v13.90",
+          "assets": [
+            "WeKan-13.90-mac-arm64.dmg"
+          ]
+        },
+        "provenance": {
+          "source": "github-releases",
+          "url": "https://github.com/wekan/wekan/releases/tag/v13.90",
+          "fetchedAt": "2026-12-25T09:57:12.233Z"
         }
       },
       {
@@ -117,20 +140,20 @@
         "label": "GitHub Releases",
         "url": "https://github.com/wekan/wekan/releases/latest",
         "facts": {
-          "tag": "v13.37",
+          "tag": "v13.90",
           "assets": [
-            "WeKan-13.37-win64.exe",
-            "wekan-13.37-bun-windows-arm64-single-file.exe",
-            "wekan-13.37-bun-windows-x64-single-file.exe",
-            "wekan-13.37-win-arm64-single-file.exe",
-            "wekan-13.37-win32-single-file.exe",
-            "wekan-13.37-win64-single-file.exe"
+            "WeKan-13.90-win64.exe",
+            "wekan-13.90-bun-windows-arm64-single-file.exe",
+            "wekan-13.90-bun-windows-x64-single-file.exe",
+            "wekan-13.90-win-arm64-single-file.exe",
+            "wekan-13.90-win32-single-file.exe",
+            "wekan-13.90-win64-single-file.exe"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/wekan/wekan/releases/tag/v13.37",
-          "fetchedAt": "2026-11-30T03:28:33.487Z"
+          "url": "https://github.com/wekan/wekan/releases/tag/v13.90",
+          "fetchedAt": "2026-12-25T09:57:12.233Z"
         }
       }
     ],
